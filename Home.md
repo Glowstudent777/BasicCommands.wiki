@@ -2,6 +2,6 @@
 
 <h3>Commands</h3>
 
- - <a href="">Smite</a>
+ - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Smite">Smite</a>
  - <a href="">Heal</a>
  - <a href="">Feed</a>
