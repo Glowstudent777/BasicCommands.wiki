@@ -5,3 +5,7 @@
  - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Smite">Smite</a>
  - <a href="">Heal</a>
  - <a href="">Feed</a>
+
+<h3 align="center">Events</h3>
+
+- <a href="">Player Join Message</a>
