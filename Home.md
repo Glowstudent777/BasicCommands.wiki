@@ -9,4 +9,4 @@
 
 <h3>Events</h3>
 
-- <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Events/JoinMessage">Player Join Message</a>
+- <a href="https://github.com/Glowstudent777/BasicCommands/wiki/JoinMessage">Player Join Message</a>
