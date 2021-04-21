@@ -3,9 +3,9 @@
 <h3>Commands</h3>
 
  - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Smite">Smite | smite.command</a>
- - <a href="">Heal | heal.command</a>
- - <a href="">Feed | feed.command</a>
- - <a href="">Vanish | vanish.command</a>
+ - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Heal">Heal | heal.command</a>
+ - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Feed">Feed | feed.command</a>
+ - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Vanish">Vanish | vanish.command</a>
 
 <h3>Events</h3>
 
