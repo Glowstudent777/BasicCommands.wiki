@@ -1,9 +1,9 @@
 <h1 align="Center">Feed</h1>
 
 ```yml
-  feed:
+  Feed:
     description: Sets Player To Max Hunger
-    usage: /<command>
+    usage: /feed
     aliases: [food, feedme]
     permission: feed.command
 ```
