@@ -3,7 +3,7 @@
 ```yml
   Heal:
     description: Heals Player To Max Health.
-    usage: /<command>
+    usage: /heal
     aliases: [healing, healme, h]
     permission: heal.command
 ```
