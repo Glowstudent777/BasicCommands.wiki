@@ -1,4 +1,4 @@
-<h3>Heal</h3>
+<h1 align="center">Heal</h1>
 
 ```yml
   heal:
