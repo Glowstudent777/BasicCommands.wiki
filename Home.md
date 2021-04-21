@@ -5,6 +5,7 @@
  - <a href="https://github.com/Glowstudent777/BasicCommands/wiki/Smite">Smite</a>
  - <a href="">Heal</a>
  - <a href="">Feed</a>
+ - <a href="">Vanish</a>
 
 <h3 align="center">Events</h3>
 
