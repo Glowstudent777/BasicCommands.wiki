@@ -7,6 +7,6 @@
  - <a href="">Feed</a>
  - <a href="">Vanish</a>
 
-<h3 align="center">Events</h3>
+<h3>Events</h3>
 
 - <a href="">Player Join Message</a>
